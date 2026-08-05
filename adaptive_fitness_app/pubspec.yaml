@@ -1,0 +1,98 @@
+name: adaptive_fitness_app
+description: "An adaptive fitness training system using RL."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  dio: ^5.4.0
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+  google_fonts: ^6.2.1
+  http: ^1.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    # ── Static Images ───────────────────────
+    - assets/images/hero_workout.jpg
+    - assets/images/goal_lose_weight.jpg
+    - assets/images/goal_build_muscle.jpg
+    - assets/images/goal_keep_fit.jpg
+    
+    # ── Exercise GIFs (Already have) ────────
+    - assets/exercises/plank_hold.gif
+    - assets/exercises/side_plank.gif
+    - assets/exercises/mountain_climbers.gif
+    - assets/exercises/bicycle_crunches.gif
+    - assets/exercises/russian_twists.gif
+    - assets/exercises/jumping_jacks.gif
+    - assets/exercises/burpees.gif
+    - assets/exercises/bodyweight_squats.gif
+    - assets/exercises/sumo_squats.gif
+    - assets/exercises/jump_squats.gif
+    - assets/exercises/bulgarian_split_squats.gif
+    - assets/exercises/lunges.gif
+    - assets/exercises/reverse_lunges.gif
+    - assets/exercises/glute_bridges.gif
+    - assets/exercises/single_leg_glute_bridge.gif
+    - assets/exercises/fire_hydrants.gif
+    - assets/exercises/donkey_kicks.gif
+    - assets/exercises/wall_sit.gif
+    - assets/exercises/calf_raises.gif
+    - assets/exercises/high_knees.gif
+    - assets/exercises/push_ups.gif
+    - assets/exercises/pike_push_ups.gif
+    - assets/exercises/diamond_push_ups.gif
+    - assets/exercises/decline_push_ups.gif
+    - assets/exercises/tricep_dips.gif
+    - assets/exercises/bicep_curls.gif
+    - assets/exercises/hammer_curls.gif
+    - assets/exercises/overhead_press.gif
+    - assets/exercises/lateral_raises.gif
+    - assets/exercises/inverted_rows.gif
+    - assets/exercises/plank.gif
+    
+    # ── Exercise GIFs (Newly Added) ─────────
+    - assets/exercises/speed_skaters.gif
+    - assets/exercises/bird_dog.gif
+    - assets/exercises/flutter_kicks.gif
+    - assets/exercises/box_step_ups.gif
+    - assets/exercises/kettlebell_swings.gif
+    - assets/exercises/neck_rolls.gif
+    - assets/exercises/seated_leg_raises.gif
+    - assets/exercises/chest_stretch.gif
+    - assets/exercises/wide_push_ups.gif
+    - assets/exercises/superman_hold.gif
+    - assets/exercises/good_mornings.gif
+    - assets/exercises/leg_raises.gif
+    - assets/exercises/squat_to_press.gif
+    - assets/exercises/dead_bug.gif
+    - assets/exercises/hip_flexor_stretch.gif
+    - assets/exercises/star_jumps.gif
+    - assets/exercises/cat_cow_stretch.gif
+    - assets/exercises/step_ups.gif
+    - assets/exercises/hip_circles.gif
+    - assets/exercises/skaters.gif
+    - assets/exercises/box_jump.gif
+    - assets/exercises/shoulder_rolls.gif
+    - assets/exercises/ab_crunches.gif
+    - assets/exercises/wrist_circles.gif
+    - assets/exercises/side_plank_hold.gif
+    - assets/exercises/front_raises.gif
+    - assets/exercises/bear_crawl.gif
+    - assets/exercises/renegade_rows.gif
+    - assets/exercises/inchworm.gif
+    - assets/exercises/tuck_jumps.gif

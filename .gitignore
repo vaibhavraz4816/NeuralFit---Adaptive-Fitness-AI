@@ -1,0 +1,74 @@
+# =====================================================================
+# NeuralFit — Adaptive Fitness AI  |  .gitignore
+# Covers: Python/FastAPI backend  +  Flutter/Dart frontend
+# =====================================================================
+
+# ---------- Secrets / environment ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---------- Python (backend/) ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+.tox/
+
+# ---------- RL training artifacts (regenerable — keep the shipped model only) ----------
+backend/model_checkpoints_final/
+backend/training_logs_final/
+*.tfevents.*
+
+# ---------- Local databases ----------
+*.db
+*.sqlite3
+
+# ---------- Flutter / Dart (adaptive_fitness_app/) ----------
+adaptive_fitness_app/build/
+adaptive_fitness_app/.dart_tool/
+adaptive_fitness_app/.flutter-plugins
+adaptive_fitness_app/.flutter-plugins-dependencies
+adaptive_fitness_app/.packages
+adaptive_fitness_app/.pub-cache/
+adaptive_fitness_app/.pub/
+adaptive_fitness_app/**/ios/Pods/
+adaptive_fitness_app/**/ios/.symlinks/
+adaptive_fitness_app/**/ios/Flutter/Flutter.framework
+adaptive_fitness_app/**/android/.gradle/
+adaptive_fitness_app/**/android/local.properties
+adaptive_fitness_app/**/android/key.properties
+adaptive_fitness_app/**/*.jks
+*.iml
+
+# ---------- IDE / editor ----------
+.vscode/
+.idea/
+*.iml
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Report / thesis assets (not part of the app — remove these lines if you want them tracked) ----------
+backend/report_plots_dark/
+backend/test_plots/
+backend/thesis_plots_advanced/
+backend/Mobile Screenshots/
